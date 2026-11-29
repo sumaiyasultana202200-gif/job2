@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blooming Oasis — Contact Us</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <style type="text/tailwindcss">
+    @theme {
+      --color-forest: #2f5d46;
+      --color-forest-dark: #1f3f2f;
+      --color-sage: #e8f0ec;
+      --color-terracotta: #c86d51;
+      --color-sand: #faf8f5;
+      --color-ink: #1e2923;
+      --font-display: "Playfair Display", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", sans-serif;
+    }
+  </style>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-sand text-ink font-sans flex flex-col min-h-screen">
+  <!-- NAVBAR START -->
+  <header class="w-full bg-white border-b border-forest/15 sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="index.html" class="flex items-center gap-2 text-forest font-display text-2xl font-bold">
+          <i class="bi bi-flower1"></i>
+          <span>Blooming Oasis</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+          <a href="index.html" class="nav-link-hover hover:text-forest">Home</a>
+          <a href="product.html" class="nav-link-hover hover:text-forest">Monstera Plant</a>
+          <a href="about.html" class="nav-link-hover hover:text-forest">About Us</a>
+          <a href="contact.html" class="nav-link-hover text-forest font-semibold">Contact Us</a>
+        </nav>
+
+        <button id="mobile-menu-btn" type="button" class="md:hidden text-2xl text-forest" aria-label="Toggle Menu">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+
+      <div id="mobile-menu" class="hidden md:hidden pb-4 pt-2 border-t border-forest/10 flex flex-col gap-3 text-sm font-medium">
+        <a href="index.html" class="hover:text-forest py-1">Home</a>
+        <a href="product.html" class="hover:text-forest py-1">Monstera Plant</a>
+        <a href="about.html" class="hover:text-forest py-1">About Us</a>
+        <a href="contact.html" class="text-forest font-semibold py-1">Contact Us</a>
+      </div>
+    </div>
+  </header>
+  <!-- NAVBAR END -->
+
+  <!-- MAIN CONTENT START -->
+  <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    <!-- CONTACT FORM & EMAIL START -->
+     <!-- CONTACT FORM & EMAIL START -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-14">
+      <div class="lg:col-span-7 bg-white border border-forest/15 rounded-2xl p-6 sm:p-8">
+        <span class="inline-block bg-sage text-forest text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full mb-3">
+          Get In Touch
+        </span>
+        <h1 class="font-display text-3xl sm:text-4xl font-bold text-forest-dark mb-2">
+          Contact Blooming Oasis
+        </h1>
+        <p class="text-sm text-ink/75 mb-6">
+          Have a question about orders, plant bundles, or studio visits? Send us a message or email us directly at
+          <a href="mailto:hello@bloomingoasis.com" class="font-semibold text-forest underline">hello@bloomingoasis.com</a>.
+        </p>
+
+        <form id="contact-form" class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="contact-name" class="block text-sm font-semibold mb-1">Full Name</label>
+              <input id="contact-name" type="text" required placeholder="Your name" class="w-full bg-sand border border-forest/25 rounded-lg px-3 py-2.5 text-sm" />
+            </div>
+            <div>
+              <label for="contact-email" class="block text-sm font-semibold mb-1">Email Address</label>
+              <input id="contact-email" type="email" required placeholder="you@example.com" class="w-full bg-sand border border-forest/25 rounded-lg px-3 py-2.5 text-sm" />
+            </div>
+          </div>
+
+          <div>
+            <label for="contact-subject" class="block text-sm font-semibold mb-1">Topic</label>
+            <select id="contact-subject" class="w-full bg-sand border border-forest/25 rounded-lg px-3 py-2.5 text-sm">
+              <option value="General Inquiry">General Inquiry</option>
+              <option value="Plant Care Question">Plant Care Question</option>
+              <option value="Eco Packaging & Orders">Eco Packaging &amp; Orders</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="contact-message" class="block text-sm font-semibold mb-1">Message</label>
+            <textarea id="contact-message" rows="4" required placeholder="How can we help your indoor garden?" class="w-full bg-sand border border-forest/25 rounded-lg px-3 py-2.5 text-sm"></textarea>
+          </div>
+
+          <button type="submit" class="bg-forest hover:bg-forest-dark text-white text-sm font-semibold px-6 py-3 rounded-lg transition cursor-pointer">
+            Send Message
+          </button>
+        </form>
+      </div>
+      <!-- CONTACT FORM & EMAIL END -->
+
+      <!-- LIVE PLANT SPECIALIST CHAT START -->
+      <div class="lg:col-span-5 bg-white border border-forest/15 rounded-2xl p-6 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between border-b border-forest/10 pb-3 mb-4">
+            <div class="flex items-center gap-2.5">
+              <span class="w-3 h-3 rounded-full bg-emerald-500 inline-block"></span>
+              <div>
+                <h2 class="font-display text-xl font-bold text-forest-dark">Plant Specialist Chat</h2>
+                <p class="text-xs text-ink/70">Hana is online for quick care tips</p>
+              </div>
+            </div>
+            <i class="bi bi-chat-dots text-xl text-forest"></i>
+          </div>
+
+          <div id="chat-messages" class="bg-sand border border-forest/10 rounded-xl p-4 h-64 overflow-y-auto space-y-3 text-sm mb-4">
+            <div class="bg-sage text-forest-dark rounded-lg p-3 max-w-[85%]">
+              <span class="block text-xs font-bold mb-0.5">Hana (Plant Specialist)</span>
+              Hi there! Need help with yellow leaves, watering schedules, or pet-safe plants? Ask me anything!
+            </div>
+          </div>
+        </div>
+
+        <form id="specialist-chat-form" class="flex gap-2">
+          <input id="chat-input" type="text" required placeholder="Ask about light, watering, pets..." class="flex-grow bg-sand border border-forest/25 rounded-lg px-3 py-2 text-sm" />
+          <button type="submit" class="bg-terracotta hover:opacity-90 text-white text-sm font-semibold px-4 py-2 rounded-lg transition cursor-pointer">
+            Send
+          </button>
+        </form>
+      </div>
+    </section>
+    <!-- LIVE PLANT SPECIALIST CHAT END -->
+
+    <!-- SOCIAL MEDIA SECTION START -->
+    <section class="bg-sage/65 border border-forest/15 rounded-2xl p-6 sm:p-8">
+      <h2 class="font-display text-2xl sm:text-3xl font-bold text-forest-dark mb-2">
+        Follow Our Daily Plant Moments
+      </h2>
+      <p class="text-sm text-ink/75 mb-6">
+        Join our social channels for bite-sized care tips, propagation reels, and behind-the-scenes studio glimpses.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="bg-white border border-forest/15 rounded-xl p-5 hover:border-forest transition block">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-bold text-forest-dark"><i class="bi bi-instagram text-terracotta mr-1.5"></i> Instagram</span>
+            <i class="bi bi-box-arrow-up-right text-xs text-forest"></i>
+          </div>
+          <p class="text-xs text-ink/75">Weekly leaf-cleaning tutorials, customer shelfies, and new arrival previews.</p>
+        </a>
+
+        <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="bg-white border border-forest/15 rounded-xl p-5 hover:border-forest transition block">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-bold text-forest-dark"><i class="bi bi-youtube text-terracotta mr-1.5"></i> YouTube</span>
+            <i class="bi bi-box-arrow-up-right text-xs text-forest"></i>
+          </div>
+          <p class="text-xs text-ink/75">Step-by-step repotting guides, Monstera moss pole builds, and greenhouse tours.</p>
+        </a>
+
+        <a href="https://www.pinterest.com" target="_blank" rel="noopener noreferrer" class="bg-white border border-forest/15 rounded-xl p-5 hover:border-forest transition block">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-bold text-forest-dark"><i class="bi bi-pinterest text-terracotta mr-1.5"></i> Pinterest</span>
+            <i class="bi bi-box-arrow-up-right text-xs text-forest"></i>
+          </div>
+          <p class="text-xs text-ink/75">Indoor plant corner moodboards, terracotta styling ideas, and light charts.</p>
+        </a>
+      </div>
+    </section>
+    <!-- SOCIAL MEDIA SECTION END -->
+
+    <!-- CONTACT CONFIRMATION POPUP START -->
+    <div id="contact-modal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4">
+      <div class="bg-white border border-forest/20 rounded-2xl max-w-md w-full p-6 text-center space-y-4 shadow-xl">
+        <div class="w-12 h-12 rounded-full bg-sage text-forest text-2xl flex items-center justify-center mx-auto">
+          <i class="bi bi-check-lg"></i>
+        </div>
+        <h3 class="font-display text-2xl font-bold text-forest-dark">Message Sent!</h3>
+        <p id="modal-summary" class="text-sm text-ink/80">
+          Thank you for reaching out to Blooming Oasis. Our team will reply to your email shortly.
+        </p>
+        <button id="close-modal-btn" type="button" class="bg-forest hover:bg-forest-dark text-white text-sm font-semibold px-6 py-2.5 rounded-lg transition cursor-pointer">
+          Close Window
+        </button>
+      </div>
+    </div>
+    <!-- CONTACT CONFIRMATION POPUP END -->
+    <!-- Future Phase 5 code will be added here -->
+    <!-- CONTACT FORM & EMAIL END -->
+
+    <!-- LIVE PLANT SPECIALIST CHAT START -->
+    <!-- Future Phase 5 code will be added here -->
+    <!-- LIVE PLANT SPECIALIST CHAT END -->
+
+    <!-- SOCIAL MEDIA SECTION START -->
+    <!-- Future Phase 5 code will be added here -->
+    <!-- SOCIAL MEDIA SECTION END -->
+  </main>
+  <!-- MAIN CONTENT END -->
+
+  <!-- FOOTER START -->
+  <footer class="w-full bg-forest-dark text-white mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div>
+          <h3 class="font-display text-xl font-bold mb-2">Blooming Oasis</h3>
+          <p class="text-sm text-white/80">Bringing calm, greenery, and mindful plant care into everyday living spaces.</p>
+          <p id="live-datetime" class="text-xs text-sage mt-3 font-medium">Loading date &amp; time...</p>
+        </div>
+
+        <div>
+          <h4 class="font-semibold mb-3">Quick Links</h4>
+          <ul class="space-y-2 text-sm text-white/85">
+            <li><a href="index.html" class="hover:underline">Home</a></li>
+            <li><a href="product.html" class="hover:underline">Monstera Plant</a></li>
+            <li><a href="about.html" class="hover:underline">About Us</a></li>
+            <li><a href="contact.html" class="hover:underline">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-semibold mb-3">Community &amp; Resources</h4>
+          <p class="text-sm text-white/80 mb-2">Explore botanical care guides from the Royal Botanic Gardens:</p>
+          <a href="https://www.kew.org/plants" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-sm underline text-sage hover:text-white">
+            <span>Kew Plant Database</span>
+            <i class="bi bi-box-arrow-up-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="border-t border-white/15 mt-8 pt-6 text-center text-xs text-white/70">
+        &copy; 2026 Blooming Oasis. All rights reserved.
+      </div>
+    </div>
+  </footer>
+  <!-- FOOTER END -->
+
+  <script src="js/script.js"></script>
+</body>
+</html>

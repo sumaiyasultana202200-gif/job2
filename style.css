@@ -1,0 +1,50 @@
+/* CUSTOM STYLES START */
+.nav-link-hover {
+  position: relative;
+  transition: color 0.25s ease;
+}
+
+.nav-link-hover::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background-color: #2f5d46;
+  transition: width 0.25s ease;
+}
+
+.nav-link-hover:hover::after {
+  width: 100%;
+}
+
+/* BAND MEMBERS LIST START */
+
+.oasis-band-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.oasis-band-item {
+  background-color: #ffffff;
+  border: 2px solid #2f5d46;
+  border-radius: 12px;
+  padding: 14px 18px;
+  color: #1e2923;
+  font-weight: 600;
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.oasis-band-item:hover {
+  background-color: #2f5d46;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+/* Future Phase 4 code will be added here */
+/* BAND MEMBERS LIST END */
+/* CUSTOM STYLES END */

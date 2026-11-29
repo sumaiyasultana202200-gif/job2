@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blooming Oasis — About Us</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <style type="text/tailwindcss">
+    @theme {
+      --color-forest: #2f5d46;
+      --color-forest-dark: #1f3f2f;
+      --color-sage: #e8f0ec;
+      --color-terracotta: #c86d51;
+      --color-sand: #faf8f5;
+      --color-ink: #1e2923;
+      --font-display: "Playfair Display", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", sans-serif;
+    }
+  </style>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-sand text-ink font-sans flex flex-col min-h-screen">
+  <!-- NAVBAR START -->
+  <header class="w-full bg-white border-b border-forest/15 sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="index.html" class="flex items-center gap-2 text-forest font-display text-2xl font-bold">
+          <i class="bi bi-flower1"></i>
+          <span>Blooming Oasis</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+          <a href="index.html" class="nav-link-hover hover:text-forest">Home</a>
+          <a href="product.html" class="nav-link-hover hover:text-forest">Monstera Plant</a>
+          <a href="about.html" class="nav-link-hover text-forest font-semibold">About Us</a>
+          <a href="contact.html" class="nav-link-hover hover:text-forest">Contact Us</a>
+        </nav>
+
+        <button id="mobile-menu-btn" type="button" class="md:hidden text-2xl text-forest" aria-label="Toggle Menu">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+
+      <div id="mobile-menu" class="hidden md:hidden pb-4 pt-2 border-t border-forest/10 flex flex-col gap-3 text-sm font-medium">
+        <a href="index.html" class="hover:text-forest py-1">Home</a>
+        <a href="product.html" class="hover:text-forest py-1">Monstera Plant</a>
+        <a href="about.html" class="text-forest font-semibold py-1">About Us</a>
+        <a href="contact.html" class="hover:text-forest py-1">Contact Us</a>
+      </div>
+    </div>
+  </header>
+  <!-- NAVBAR END -->
+
+  <!-- MAIN CONTENT START -->
+  <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    <!-- FOUNDERS STORY START -->
+    <section class="bg-white border border-forest/15 rounded-2xl p-6 sm:p-10 mb-14">
+      <span class="inline-block bg-sage text-forest text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full mb-3">
+        Our Story &amp; Mission
+      </span>
+      <h1 class="font-display text-3xl sm:text-4xl font-bold text-forest-dark mb-4">
+        Bringing Nature Indoors With Care &amp; Intention
+      </h1>
+      <p class="text-base text-ink/80 leading-relaxed mb-4">
+        Blooming Oasis began when our founders—Nadia Rahman and Tariq Hossain—started sharing cuttings from their sunny apartment window with friends who felt stressed by busy city routines. Watching how a single green leaf could brighten a workspace sparked a simple mission: make indoor plant care welcoming, clear, and joyful for beginners.
+      </p>
+      <p class="text-base text-ink/80 leading-relaxed">
+        Every plant we offer is selected for healthy roots, adaptability to home environments, and long-term vitality so your space feels calm and alive.
+      </p>
+    </section>
+    <!-- FOUNDERS STORY END -->
+
+    <!-- ECO SOURCING START -->
+    <section class="mb-14">
+      <h2 class="font-display text-2xl sm:text-3xl font-bold text-forest-dark mb-2">
+        Responsible Cultivation &amp; Eco-Friendly Packaging
+      </h2>
+      <p class="text-sm text-ink/75 mb-6">
+        How we partner with growers and protect plants in transit without unnecessary waste.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-sage/70 border border-forest/15 rounded-xl p-6">
+          <h3 class="font-display text-xl font-bold text-forest-dark mb-2">
+            <i class="bi bi-globe-americas text-forest mr-1"></i> Responsible Growers
+          </h3>
+          <p class="text-sm text-ink/80 leading-relaxed">
+            We source from greenhouses that practice integrated pest management, water recycling, and ethical worker standards.
+          </p>
+        </div>
+
+        <div class="bg-sage/70 border border-forest/15 rounded-xl p-6">
+          <h3 class="font-display text-xl font-bold text-forest-dark mb-2">
+            <i class="bi bi-box-seam text-terracotta mr-1"></i> Plastic-Reduced Shipping
+          </h3>
+          <p class="text-sm text-ink/80 leading-relaxed">
+            Plants travel in breathable corrugated sleeves, recycled kraft paper wraps, and biodegradable cushioning that holds pots securely.
+          </p>
+        </div>
+
+        <div class="bg-sage/70 border border-forest/15 rounded-xl p-6">
+          <h3 class="font-display text-xl font-bold text-forest-dark mb-2">
+            <i class="bi bi-flower2 text-forest mr-1"></i> Peat-Conscious Mixes
+          </h3>
+          <p class="text-sm text-ink/80 leading-relaxed">
+            Our potting blends use coconut coir, perlite, and bark to support healthy root aeration while reducing peat reliance.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- ECO SOURCING END -->
+
+    <!-- TEAM BIOS START -->
+    <section class="mb-14">
+      <h2 class="font-display text-2xl sm:text-3xl font-bold text-forest-dark mb-2">
+        Plant Enthusiasts Behind Blooming Oasis
+      </h2>
+      <p class="text-sm text-ink/75 mb-6">
+        Meet the people who pick healthy plants, write care guides, and answer your questions.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="bg-white border border-forest/15 rounded-xl overflow-hidden">
+          <!-- Replace placeholder image with Nadia's portrait -->
+          <img src="https://placehold.co/500x340/2f5d46/ffffff?text=Nadia+Rahman" alt="Nadia Rahman, Co-Founder" class="w-full h-48 object-cover" />

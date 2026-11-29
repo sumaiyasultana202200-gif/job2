@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blooming Oasis — Home</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <style type="text/tailwindcss">
+    @theme {
+      --color-forest: #2f5d46;
+      --color-forest-dark: #1f3f2f;
+      --color-sage: #e8f0ec;
+      --color-terracotta: #c86d51;
+      --color-sand: #faf8f5;
+      --color-ink: #1e2923;
+      --font-display: "Playfair Display", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", sans-serif;
+    }
+  </style>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="bg-sand text-ink font-sans flex flex-col min-h-screen">
+  <!-- NAVBAR START -->
+  <header class="w-full bg-white border-b border-forest/15 sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="index.html" class="flex items-center gap-2 text-forest font-display text-2xl font-bold">
+          <i class="bi bi-flower1"></i>
+          <span>Blooming Oasis</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+          <a href="index.html" class="nav-link-hover text-forest font-semibold">Home</a>
+          <a href="product.html" class="nav-link-hover hover:text-forest">Monstera Plant</a>
+          <a href="about.html" class="nav-link-hover hover:text-forest">About Us</a>
+          <a href="contact.html" class="nav-link-hover hover:text-forest">Contact Us</a>
+        </nav>
+
+        <button id="mobile-menu-btn" type="button" class="md:hidden text-2xl text-forest" aria-label="Toggle Menu">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+
+      <div id="mobile-menu"
+        class="hidden md:hidden pb-4 pt-2 border-t border-forest/10 flex flex-col gap-3 text-sm font-medium">
+        <a href="index.html" class="text-forest font-semibold py-1">Home</a>
+        <a href="product.html" class="hover:text-forest py-1">Monstera Plant</a>
+        <a href="about.html" class="hover:text-forest py-1">About Us</a>
+        <a href="contact.html" class="hover:text-forest py-1">Contact Us</a>
+      </div>
+    </div>
+  </header>
+  <!-- NAVBAR END -->
+
+  <!-- MAIN CONTENT START -->
+  <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    <!-- HERO COLLAGE START -->
+
+    <!-- HERO COLLAGE START -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mb-16">
+      <div class="lg:col-span-6 space-y-5">
+        <span
+          class="inline-block bg-sage text-forest text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full">
+          Indoor Botanical Studio
+        </span>
+        <h1 class="font-display text-4xl sm:text-5xl font-bold text-forest-dark leading-tight">
+          Bring Lush, Living Calm Into Your Home
+        </h1>
+        <p class="text-base text-ink/80 leading-relaxed">
+          Hand-selected houseplants, thoughtful care guides, and beginner-friendly matches tailored to your light,
+          schedule, and pets.
+        </p>
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="#plant-matchmaker"
+            class="bg-forest hover:bg-forest-dark text-white text-sm font-semibold px-5 py-3 rounded-lg transition">
+            Take Plant Quiz
+          </a>
+          <a href="#popular-plants"
+            class="border border-forest text-forest hover:bg-sage text-sm font-semibold px-5 py-3 rounded-lg transition">
+            Popular Houseplants
+          </a>
+          <a href="#care-guides" class="text-forest hover:underline text-sm font-semibold px-3 py-3">
+            Care Guides &rarr;
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 grid grid-cols-2 sm:grid-cols-3 gap-3">
+        <!-- Replace placeholder images with your own plant collage photos -->
+        <img src="img/images.webp" alt="Vibrant Monstera deliciosa leaf"
+          class="w-full h-44 sm:h-52 object-cover rounded-xl col-span-2 sm:col-span-1" />
+        <img src="image2.jfif" alt="Lush Boston fern foliage"
+          class="w-full h-44 sm:h-52 object-cover rounded-xl" />
+        <img src="images3.jfif" alt="Plants in terracotta pots"
+          class="w-full h-44 sm:h-52 object-cover rounded-xl" />
+        <img src="images4.jfif"
+          alt="Variety of green indoor houseplants"
+          class="w-full h-40 object-cover rounded-xl col-span-2 sm:col-span-3" />
+      </div>
+    </section>
+    <!-- HERO COLLAGE END -->
+
+    <!-- PLANT MATCHMAKER QUIZ START -->
+    <section id="plant-matchmaker" class="bg-white border border-forest/15 rounded-2xl p-6 sm:p-8 mb-16">
+      <div class="max-w-3xl">
+        <h2 class="font-display text-3xl font-bold text-forest-dark mb-2">Plant Matchmaker Quiz</h2>
+        <p class="text-sm text-ink/75 mb-6">
+          Pick your room light, care style, and pet safety preference to get a quick plant match.
+        </p>
+
+        <form id="plant-quiz-form" class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-5">
+          <div>
+            <label for="quiz-light" class="block text-sm font-semibold mb-1">Sunlight</label>
+            <select id="quiz-light" class="w-full border border-forest/25 rounded-lg px-3 py-2 text-sm bg-sand">
+              <option value="bright">Bright Indirect Light</option>
+              <option value="low">Low to Medium Light</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="quiz-care" class="block text-sm font-semibold mb-1">Care Level</label>
+            <select id="quiz-care" class="w-full border border-forest/25 rounded-lg px-3 py-2 text-sm bg-sand">
+              <option value="easy">Low Maintenance (Beginner)</option>
+              <option value="regular">Weekly Care &amp; Misting</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="quiz-pet" class="block text-sm font-semibold mb-1">Pet Friendly?</label>
+            <select id="quiz-pet" class="w-full border border-forest/25 rounded-lg px-3 py-2 text-sm bg-sand">
+              <option value="yes">Yes — Pet Safe</option>
+              <option value="no">No Pets (Any Plant)</option>
+            </select>
+          </div>
+
+          <div class="sm:col-span-3 pt-1">
+            <button type="submit"
+              class="bg-terracotta hover:opacity-90 text-white text-sm font-semibold px-6 py-2.5 rounded-lg transition">
+              Find My Plant Match
+            </button>
+          </div>
+        </form>
+
+        <div id="quiz-result" class="bg-sage border border-forest/20 rounded-xl p-4 text-sm text-forest-dark">
+          Choose your preferences above and click <strong>Find My Plant Match</strong> to see your recommendation.
+        </div>
+      </div>
+    </section>
+    <!-- PLANT MATCHMAKER QUIZ END -->
+
+    <!-- POPULAR HOUSEPLANTS START -->
+    <section id="popular-plants" class="mb-16">
+      <div class="flex items-end justify-between mb-6">
+        <div>
+          <h2 class="font-display text-3xl font-bold text-forest-dark">Popular Houseplants</h2>
+          <p class="text-sm text-ink/75 mt-1">Favorites loved for easy growth and timeless indoor style.</p>
+        </div>
+        <a href="product.html" class="text-sm font-semibold text-forest hover:underline">View Monstera &rarr;</a>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <article class="bg-white border border-forest/15 rounded-xl overflow-hidden">
+          <!-- Replace placeholder image with Monstera photo -->
+          <img src="images5.jfif" alt="Monstera Deliciosa"
+            class="w-full h-48 object-cover" />
+          <div class="p-5">
+            <h3 class="font-display text-xl font-bold text-forest-dark">Monstera Deliciosa</h3>
+            <p class="text-sm text-ink/75 mt-1 mb-4">Iconic split leaves that thrive in bright indirect light with
+              weekly watering.</p>
+            <a href="product.html" class="inline-block text-sm font-semibold text-forest hover:underline">See Details
+              &amp; Care &rarr;</a>
+          </div>
+        </article>
+
+        <article class="bg-white border border-forest/15 rounded-xl overflow-hidden">
+          <!-- Replace placeholder image with Snake Plant photo -->
+          <img src="images6.jfif" alt="Snake Plant"
+            class="w-full h-48 object-cover" />
+          <div class="p-5">
+            <h3 class="font-display text-xl font-bold text-forest-dark">Snake Plant</h3>
+            <p class="text-sm text-ink/75 mt-1 mb-4">Upright architectural leaves that tolerate low light and infrequent
+              watering.</p>
+            <a href="#care-guides" class="inline-block text-sm font-semibold text-forest hover:underline">Read Care Tips
+              &rarr;</a>
+          </div>
+        </article>
+
+        <article class="bg-white border border-forest/15 rounded-xl overflow-hidden">
+          <!-- Replace placeholder image with Peace Lily photo -->
+          <img src="images7.jfif" alt="Peace Lily"
+            class="w-full h-48 object-cover" />
+          <div class="p-5">
+            <h3 class="font-display text-xl font-bold text-forest-dark">Peace Lily</h3>
+            <p class="text-sm text-ink/75 mt-1 mb-4">Glossy dark foliage and white blooms suited for shaded corners and
+              offices.</p>
+            <a href="#care-guides" class="inline-block text-sm font-semibold text-forest hover:underline">Read Care Tips
+              &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <!-- POPULAR HOUSEPLANTS END -->
+
+    <!-- CURATED COLLECTIONS START -->
+    <section id="curated-collections" class="mb-16">
+      <h2 class="font-display text-3xl font-bold text-forest-dark mb-2">Curated Collections</h2>
+      <p class="text-sm text-ink/75 mb-6">Themed plant sets grouped by space and lifestyle.</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-sage/70 border border-forest/15 rounded-xl p-6">
+          <h3 class="font-display text-xl font-bold text-forest-dark mb-2">Sunny Window Trio</h3>
+          <p class="text-sm text-ink/80 mb-3">Bright-light lovers that soak up morning sun and add vibrant texture to
+            sills.</p>
+          <span class="text-xs font-semibold text-forest">3 Plants Included</span>
+        </div>
+
+        <div class="bg-sage/70 border border-forest/15 rounded-xl p-6">
+          <h3 class="font-display text-xl font-bold text-forest-dark mb-2">Pet-Safe Sanctuary</h3>
+          <p class="text-sm text-ink/80 mb-3">Non-toxic greenery chosen for homes with curious cats and playful dogs.
+          </p>
+          <span class="text-xs font-semibold text-forest">3 Plants Included</span>
+        </div>
+
+        <div class="bg-sage/70 border border-forest/15 rounded-xl p-6">
+          <h3 class="font-display text-xl font-bold text-forest-dark mb-2">Calm Desk Set</h3>
+          <p class="text-sm text-ink/80 mb-3">Compact, low-fuss plants that refresh study desks and cozy reading nooks.
+          </p>
+          <span class="text-xs font-semibold text-forest">2 Plants Included</span>
+        </div>
+      </div>
+    </section>
+    <!-- CURATED COLLECTIONS END -->
+
+    <!-- PLANT CARE GUIDES START -->
+    <section id="care-guides" class="bg-white border border-forest/15 rounded-2xl p-6 sm:p-8 mb-16">
+      <h2 class="font-display text-3xl font-bold text-forest-dark mb-2">Plant Care Guides</h2>
+      <p class="text-sm text-ink/75 mb-6">Simple habits to keep leaves healthy all year round.</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div>
+          <h3 class="font-semibold text-base text-forest-dark mb-1"><i class="bi bi-droplet text-forest mr-1"></i>
+            Watering Rhythm</h3>
+          <p class="text-sm text-ink/75">Check the top 1–2 inches of soil with your finger before watering. Avoid
+            standing water in saucers.</p>
+        </div>
+        <div>
+          <h3 class="font-semibold text-base text-forest-dark mb-1"><i class="bi bi-sun text-terracotta mr-1"></i>
+            Filtered Sunlight</h3>
+          <p class="text-sm text-ink/75">Sheer curtains diffuse harsh afternoon rays so tropical leaves stay green
+            without scorching.</p>
+        </div>
+        <div>
+          <h3 class="font-semibold text-base text-forest-dark mb-1"><i class="bi bi-arrow-repeat text-forest mr-1"></i>
+            Repotting &amp; Soil</h3>
+          <p class="text-sm text-ink/75">Refresh potting mix every 12–18 months and size up by 1–2 inches when roots
+            circle the pot.</p>
+        </div>
+      </div>
+    </section>
+    <!-- PLANT CARE GUIDES END -->
+
+    <!-- ABOUT PREVIEW START -->
+    <section id="about-preview"
+      class="bg-sage/60 border border-forest/15 rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="max-w-2xl">
+        <h2 class="font-display text-3xl font-bold text-forest-dark mb-2">About Blooming Oasis</h2>
+        <p class="text-sm sm:text-base text-ink/80 leading-relaxed">
+          Started by plant lovers who believe greenery makes everyday routines calmer, Blooming Oasis pairs healthy
+          indoor plants with sustainable packaging and clear care guidance.
+        </p>
+      </div>
+      <a href="about.html"
+        class="shrink-0 bg-forest hover:bg-forest-dark text-white text-sm font-semibold px-5 py-3 rounded-lg transition">
+        Our Full Story
+      </a>
+    </section>
+    <!-- ABOUT PREVIEW END -->
+    <!-- Future Phase 2 code will be added here -->
+    <!-- HERO COLLAGE END -->
+
+    <!-- PLANT MATCHMAKER QUIZ START -->
+    <!-- Future Phase 2 code will be added here -->
+    <!-- PLANT MATCHMAKER QUIZ END -->
+
+    <!-- POPULAR HOUSEPLANTS START -->
+    <!-- Future Phase 2 code will be added here -->
+    <!-- POPULAR HOUSEPLANTS END -->
+
+    <!-- CURATED COLLECTIONS START -->
+    <!-- Future Phase 2 code will be added here -->
+    <!-- CURATED COLLECTIONS END -->
+
+    <!-- PLANT CARE GUIDES START -->
+    <!-- Future Phase 2 code will be added here -->
+    <!-- PLANT CARE GUIDES END -->
+
+    <!-- ABOUT PREVIEW START -->
+
+
+    !-- Future Phase 2 code will be added here -->
+    <!-- ABOUT PREVIEW END -->
+  </main>
+  <!-- MAIN CONTENT END -->
+
+  <!-- FOOTER START -->
+  <footer class="w-full bg-forest-dark text-white mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div>
+          <h3 class="font-display text-xl font-bold mb-2">Blooming Oasis</h3>
+          <p class="text-sm text-white/80">Bringing calm, greenery, and mindful plant care into everyday living spaces.
+          </p>
+          <p id="live-datetime" class="text-xs text-sage mt-3 font-medium">Loading date &amp; time...</p>
+        </div>
+
+        <div>
+          <h4 class="font-semibold mb-3">Quick Links</h4>
+          <ul class="space-y-2 text-sm text-white/85">
+            <li><a href="index.html" class="hover:underline">Home</a></li>
+            <li><a href="product.html" class="hover:underline">Monstera Plant</a></li>
+            <li><a href="about.html" class="hover:underline">About Us</a></li>
+            <li><a href="contact.html" class="hover:underline">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-semibold mb-3">Community &amp; Resources</h4>
+          <p class="text-sm text-white/80 mb-2">Explore botanical care guides from the Royal Botanic Gardens:</p>
+          <a href="https://www.kew.org/plants" target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1 text-sm underline text-sage hover:text-white">
+            <span>Kew Plant Database</span>
+            <i class="bi bi-box-arrow-up-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="border-t border-white/15 mt-8 pt-6 text-center text-xs text-white/70">
+        &copy; 2026 Blooming Oasis. All rights reserved.
+      </div>
+    </div>
+  </footer>
+  <!-- FOOTER END -->
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
